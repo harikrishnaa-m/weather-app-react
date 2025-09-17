@@ -1,0 +1,35 @@
+#temperature {
+  font-size: 80px;
+  line-height: 1;
+}
+#location {
+  font-size: 40px;
+}
+.weather-data {
+  width: 100%;
+  margin-top: 40px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+}
+
+.weather-data .col {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 22px;
+}
+
+.weather-data .col span {
+  display: block;
+  font-size: 16px;
+}
+
+.weather-data .col img {
+  width: 26px;
+  margin-top: 10px;
+}
+#global {
+  color: rgb(2, 2, 70);
+  text-shadow: 0px 0px 2px rgb(255, 255, 255);
+}
